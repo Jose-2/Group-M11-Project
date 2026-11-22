@@ -1,3 +1,5 @@
+
+
 try{
     let myForm = document.querySelector('#myForm');
     let myName = document.querySelector('#name');
@@ -29,11 +31,12 @@ try{
         })
         .then(response => response.json())
         .then((responsedata) => {
-            console.log(responsedata);
+            console.log("reidrect url is:",responsedata.redirect);
+            window.location.href = responsedata.redirect;
             
-            confirmMessage.textContent=`Hi ${myName.value}, your
-            message has been received, we will contact you at
-            ${responsedata.email}`;
+            //confirmMessage.textContent=`Hi ${myName.value}, your
+            //message has been received, we will contact you at
+            //${responsedata.email}`;
         });
     
 
