@@ -1,0 +1,10 @@
+{
+<<<<<<< HEAD:node-express/app/public/Submission.json
+  "name": "aa",
+  "email": "test@gmail.com",
+=======
+  "name": "joe",
+  "email": "joe@gmail.com",
+>>>>>>> 353b09519e95d9ac22660dd75048cec39faec0fa:public/Submission.json
+  "message": "hello"
+}
