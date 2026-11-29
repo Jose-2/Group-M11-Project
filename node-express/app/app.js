@@ -4,6 +4,12 @@ const fs = require('fs');
 const app = express();
 const port = 3000;
 const filePath = path.join(__dirname,'public','Index.html')
+const helmet = require('helmet');
+
+
+//security: add keys and digital certificates
+app.use(helmet());
+
 
 app.set('view engine', 'ejs');
 
@@ -18,28 +24,26 @@ app.get('/', (req, res) => {
    })
 
 });
-const filepath2 = path.join(__dirname,'public','Submission.json')
+const filepath = path.join(__dirname,'public','Submission.json')
 
 app.post("/contact", (req,res)=>{
     console.log(req.body);
-    let name = req.body.name;
-    let email = req.body.email;
-    let message = req.body.message;
+    if (/\d/.test(req.body.name)){
+        return res.status(400).json({error: "Names should not have numbers"});
+
+    }
     const formdata = {
         name: req.body.name,
         email: req.body.email,
         message: req.body.message
     };
-    console.log("recieved",name);
-    fs.writeFileSync(filepath2,JSON.stringify(formdata,null,2),'utf8');
+    fs.writeFileSync(filepath,JSON.stringify(formdata,null,2),'utf8');
     res.json({redirect: '/Sign-Up'});
-    //res.json({email:email});
    
 });
 app.get('/Sign-Up',(req,res)=>{
     console.log("hello");
-    const data = JSON.parse(fs.readFileSync(filepath2,'utf8'));
-    console.log("retrieved",data);
+    const data = JSON.parse(fs.readFileSync(filepath,'utf8'));
     res.render('Sign-Up', {name: data.name , email: data.email , message: data.message});
 
 })

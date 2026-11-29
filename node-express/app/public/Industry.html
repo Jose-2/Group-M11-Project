@@ -5,6 +5,8 @@
     <meta name = "viewport" content="width=device-width, initial-scale=1" >
     <meta charset="UTF-8">
     <link rel="stylesheet" href="Sustainability.css" >
+    <script src="Scripts/apps.js" defer></script>
+    <script type="text/javascript" src="https://www.gstatic.com/charts/loader.js"></script>
     <meta name="Author" content="Group M11">
 </head>
 <body>
@@ -12,8 +14,17 @@
                 <ul>
                 <li class="active" ><a href="index.html">Home</a></li>
                 <li><a href="Info.html">Team Info</a></li>
-                <li><a href="UNGoals.html">Goals</a></li>
-                <li><a href="Signup.html">Sign Up</a></li> 
+                <li><a href="Signup.html">Sign Up</a></li>
+                <li>
+                    <div class = "drop">
+                        <a href="UNGoals.html">Goals</a>
+                        <div class = "dropdown">
+                            <a href="Consumption.html">Consumption</a>
+                            <a href="Hunger.html">Goals</a>
+                            <a href="Industry.html">Industry</a>
+                        </div>
+                    </div>
+                </li> 
                 </ul>
         </nav>
         <main>
@@ -49,5 +60,8 @@
             </article>
             
         </section>
+        <div id = "plotIndustry">
+            
+        </div>
     </main>
 </body>
