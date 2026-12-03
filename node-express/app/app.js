@@ -3,7 +3,7 @@ const path = require('path');
 const fs = require('fs');
 const app = express();
 const port = 3000;
-const filePath = path.join(__dirname,'public','Index.html')
+const filepath = path.join(__dirname,'public','Submission.json');
 const helmet = require('helmet');
 
 
@@ -24,14 +24,16 @@ app.get('/', (req, res) => {
    })
 
 });
-const filepath = path.join(__dirname,'public','Submission.json')
+
+//CHeck the minimum requirements
+
 
 app.post("/contact", (req,res)=>{
     console.log(req.body);
-    if (/\d/.test(req.body.name)){
-        return res.status(400).json({error: "Names should not have numbers"});
+    //if (/\d/.test(req.body.name)){
+      //  return res.status(400).json({error: "Names should not have numbers"});
 
-    }
+   // }
     const formdata = {
         name: req.body.name,
         email: req.body.email,
