@@ -1,99 +1,134 @@
 <!DOCTYPE HTML>
 <html lang="en">
 <head> 
-    <title>Sustainability</title>
-    <meta name = "viewport" content="width=device-width, initial-scale=1" >
-    <meta charset="UTF-8">
-    <link rel="stylesheet" href="Sustainability.css" >
-    <script src="Scripts/apps.js" defer></script>
-    <meta name="Author" content="Group M11">
+    <title>Team Info</title>
+    <meta name = "viewport" content = "width=device-width, initial-scale=1">
+    <meta charset = "UTF-8">
+    <link rel = "stylesheet" href = "Sustainability.css">
+    <script src = "Scripts/apps.js" defer></script>
+    <meta name = "Author" content="Group M11">
 </head>
 <body>
-    <nav>
+    <a href="#main-content" class = "skip-link">
+        Skip to main content
+    </a>
+    
+    <div id="wrapper">
+        <header>
+            <h1>Team Info</h1>
+            <a id="icon"><i class="fa fa-bars"></i></a>
+            <nav>
                 <ul>
-                <li><a href="index.html">Home</a></li>
-                <li class="active"><a href="Info.html">Team Info</a></li>
-                <li><a href="Signup.html">Sign Up</a></li>
-                <li>
-                    <div class = "drop">
-                        <a href="UNGoals.html">Goals</a>
-                        <div class = "dropdown">
-                            <a href="Consumption.html">Consumption</a>
-                            <a href="Hunger.html">Hunger</a>
-                            <a href="Industry.html">Industry</a>
+                    <li><a href = "index.html">Home</a></li>
+                    <li class = "active"><a href = "Info.html">Team Info</a></li>
+                    <li><a href = "Signup.html">Sign Up</a></li>
+                    <li>
+                        <div class = "drop">
+                            <a href = "UNGoals.html">Goals</a>
+                            <div class = "dropdown">
+                                <a href = "Consumption.html">Consumption</a>
+                                <a href = "Hunger.html">Hunger</a>
+                                <a href = "Industry.html">Industry</a>
+                            </div>
                         </div>
-                    </div>
-                </li> 
+                    </li> 
                 </ul>
-        </nav>
-        <main>
-            <h1>Group Members</h1>
-        <p id ="mypara"></p><br>
-        <section>
-        <article >
-            <h2>Jose Rodrigues</h2>
-            <p>Project Lead:, I have contribued on all pages etc.
-            </p>
-        </article>
-        <article >
-            <h2>Rares Gamanescu </h2>
-            <p> </p>
-            </article>
-        
-            <article >
-            <h2>Jack Stubbs</h2>
-            <p> </p>
-            </article>
-            <article >
-            <h2>Bayley Squires</h2>
-            
-            <p>  </p>
-            </article>
-            
-        </section>
-    </main>
-     <table>
-  <tr>
-    <th>Page</th>
-    <th>Task</th>
-    <th>Who/Name</th>
-  </tr>
-  <tr>
-    <td>Index.html</td>
-    <td>HTML, CSS, Fetch call ,JSON, node/express</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>Info.html</td>
-    <td>HTML, CSS, Fetch call ,JSON, node/express</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>Sign-up.html</td>
-    <td>HTML, CSS, Fetch call ,JSON, node/express</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>UNGoals.html</td>
-    <td>HTML, CSS, Fetch call ,JSON, node/express</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>Consumption.html</td>
-    <td>HTML, CSS, Fetch call ,JSON, node/express</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>Hunger.html</td>
-    <td>HTML, CSS, Fetch call ,JSON, node/express</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>Industry.html</td>
-    <td>HTML, CSS, Fetch call ,JSON, node/express</td>
-    <td></td>
-  </tr>
-</table> 
-</body>
+            </nav>
+            <div class = "settings-container">
+                <button id = "settingsButton">⚙</button>
+                <div id = "accessibilityPanel" hidden>
+                    <h2>Accessibility Settings</h2>
+                    <button id = "increaseText">Increase Text</button>
+                    <button id = "decreaseText">Decrease Text</button>
+                    <button id = "darkMode">Dark Mode</button>
+                    <button id = "highContrast">High Contrast</button>
+                    <button id = "spacing">Increase Text Spacing</button>
+                    <button id = "reset">Reset Settings</button>
+                </div>
+            </div>
+        </header>
+    </div>
 
+    <main id = "main-content">
+        <h1>Group Members</h1>
+        <p id = "mypara"></p><br>
+
+        <section>
+            <article class = "card">
+                <h2>Jose Rodrigues</h2>
+                <p>Project Lead: I have contributed on all pages etc.</p>
+            </article>
+
+            <article class = "card">
+                <h2>Rares Gamanescu</h2>
+                <p></p>
+            </article>
+
+            <article class = "card">
+                <h2>Jack Stubbs</h2>
+                <p></p>
+            </article>
+
+            <article class = "card">
+                <h2>Bayley Squires</h2>
+                <p>a shadow on the wall ¯\_(ツ)_/¯</p>
+            </article>
+        </section>
+
+        <table>
+            <tr>
+                <th>Page</th>
+                <th>Task</th>
+                <th>Who/Name</th>
+            </tr>
+            <tr>
+                <td>Index.html</td>
+                <td>HTML, CSS, Fetch call, JSON, node/express</td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>Info.html</td>
+                <td>HTML, CSS, Fetch call, JSON, node/express</td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>Sign-up.html</td>
+                <td>HTML, CSS, Fetch call, JSON, node/express</td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>UNGoals.html</td>
+                <td>HTML, CSS, Fetch call, JSON, node/express</td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>Consumption.html</td>
+                <td>HTML, CSS, Fetch call, JSON, node/express</td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>Hunger.html</td>
+                <td>HTML, CSS, Fetch call, JSON, node/express</td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>Industry.html</td>
+                <td>HTML, CSS, Fetch call, JSON, node/express</td>
+                <td></td>
+            </tr>
+        </table>
+    </main>
+
+    <footer>
+        <p>Sustainability project 2026 ©</p>
+        <div class="footerContent">
+            <ul>
+                <li><a href = "index.html">Home</a></li>
+                <li><a href = "Info.html">Team Info</a></li>
+                <li><a href = "Signup.html">Sign Up</a></li>
+                <li><a href = "UNGoals.html">Goals</a></li>
+            </ul>
+        </div>
+    </footer>
+</body>
 </html>
