@@ -9,89 +9,137 @@
     <meta name="Author" content="Group M11">
 </head>
 <body>
-    <nav>
-        <ul>
-        <li class="active" ><a href="index.html">Home</a></li>
-        <li><a href="Info.html">Team Info</a></li>
-        <li><a href="Signup.html">Sign Up</a></li>
-        <li>
-            <div class = "drop">
-                <a href="UNGoals.html">Goals</a>
-                <div class = "dropdown">
-                    <a href="Consumption.html">Consumption</a>
-                    <a href="Hunger.html">Goals</a>
-                    <a href="Industry.html">Industry</a>
-                </div>
-            </div>
-        </li> 
-        </ul>
-        </nav>
+    <a href="#main-content" class="skip-link">
+    Skip to main content
+</a>
+       <div id = "wrapper">
+        <header>
+            <h1 >Home Page</h1>
+                <a id="icon"><i class="fa fa-bars"></i></a>
+            <nav>
+                <ul>
+                <li class="active" ><a href="index.html">Home</a></li>
+                <li><a href="Info.html">Team Info</a></li>
+                <li><a href="Signup.html">Sign Up</a></li>
+                <li>
+                    <div class = "drop">
+                        <a href="UNGoals.html">Goals</a>
+                        <div class = "dropdown">
+                            <a href="Consumption.html">Consumption</a>
+                            <a href="Hunger.html">Hunger</a>
+                            <a href="Industry.html">Industry</a>
+                        </div>
+                    </div>
+                </li> 
+                </ul>
+                </nav>
+            <div class="settings-container">
 
-    <h1>Home</h1> 
-    <div class ="main">  
-    <p>Main Content</p>
-    <img src="" alt="Main Image">
-    </div> 
-    <br>
-    <section>
-        <article class="services">
-            <div class="container">
-                <div class="card">
-                    <div class="face front">
-                        <img src="" alt="Main Image">
-                    <h2>Consumption</h2>
-                </div>
-                    <div class="face back">
-                        <h2>Overview</h2>
-                        <p>Stuff here:</p>
-                    </div>
-                </div>
+            <button id="settingsButton">⚙</button>
+
+            <div id="accessibilityPanel" hidden>
+
+                <h2>Accessibility Settings</h2>
+
+                <button id="increaseText">Increase Text</button>
+                <button id="decreaseText">Decrease Text</button>
+                <button id="darkMode">Dark Mode</button>
+                <button id="highContrast">High Contrast</button>
+                <button id="spacing">Increase Text Spacing</button>
+                <button id="reset">Reset Settings</button>
+
             </div>
-            </article>
-        <article class="services">
-            <div class="container">
-                <div class="card">
-                    <div class="face front">
-                        <img src="" alt="Main Image">
-                    <h2>Hunger</h2>
-                </div>
-                    <div class="face back">
-                        <h2>Overview</h2>
-                        <p>Stuff here:</p>
-                    </div></div>
-                </div>
-            </div>
+
+        </div>
+        
+    
+    
+        </div>
+        </header>
+
+        
+
+    <main id = "main-content">
+        <section>
+        
+        <article class ="main">  
+        <p>Main Content</p>
+        
+        </article> 
+        <article>
+            <img src="Assets/placeholder.png" alt="Main Image">
         </article>
-        <article class="services">
-            <div class="container">
-                <div class="card">
-                    <div class="face front">
-                        <img src="" alt="Main Image">
-                    <h2>Industry</h2>
-                </div>
-                    <div class="face back">
-                        <h2>Overview</h2>
-                        <p>Stuff here:</p>
-                    </div>
-                </div>
-            </div>
-        </article>
-            <div class ="main">
-                <h2>Info Page </h2>
-                <p> Summary of info</p>
-            </div>
-            <br>
-            <div class ="main">
-                <h2>Sign-Up </h2>
-                <p> Detail of Summary</p>
-            </div>
-           
-            
         </section>
-    <footer>
-        <p>Copyright © 2026 UN project</p>
-        <p><a href="mailto:hege@example.com">Send Email Here</a></p>
-    </footer>
+        <br>
+        <section>
+        <article class ="main">
+            <h1> UN  Development Goals</h1>
+            <p>Explore These Goals<p>
+          
+            <img src="Assets/placeholder.png" alt="Placeholder">
+            <p>Explore These Goals<p>
+            <button id="goalButton">Explore Further</button> 
+                </article>
+            </section>
+            <br>
+        <section class = "scroll-container">
+            <h2>Explore These Goals<h2>
+            <ul>
+            <li>
+                <img src="Assets/placeholder.png" alt="Placeholder">
+                <h3>Consumption</h3>
+                
+                <p>Description Here</p>
+                <a href="Consumption.html">Learn More</a>
+            </li>
+            <li>
+                <img src="Assets/placeholder.png" alt="Placeholder">
+                <h3>Hunger</h3>
+                
+                <p>Description Here</p>
+                <a href="Hunger.html">Learn More</a>
+            </li>
+            <li>
+                <img src="Assets/placeholder.png" alt="Placeholder">
+                <h3>Industry</h3>
+                <p>Description Here</p>
+                <a href="Industry.html">Learn More</a>
+            </li>
+
+            </ul>
+        </section>
+        <br>
+        <section class = "infoLayout">
+            <h2>Learn more about this project</h2>
+                <article class ="card">
+                    
+                    <h3>Info Page </h3>
+                    <p>This is about who did this project</p>
+                    <a href="Info.html">Learn More</a>
+                </article>
+                <br>
+                <article class = "card">
+                    <h3>Sign-Up </h3>  
+                    <p>If you want more information on this you can sign up</p>
+                    <a href="Signup.html">Sign-Up Here</a>
+                </article>
+              
+            </section>
+            <p><a href="#main-content">
+            Return to main content
+            </a></p>
+            </main>
+        <footer>
+            <p>Sustainability project 2026 ©</p>
+            <div class= "footerContent">
+                <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="Info.html">Team Info</a></li>
+                <li><a href="Signup.html">Sign Up</a></li>
+                <li><a href="UNGoals.html">Goals</a></li>
+                </ul>
+            </div>
+        </footer>
 
 </body>
 </html>
