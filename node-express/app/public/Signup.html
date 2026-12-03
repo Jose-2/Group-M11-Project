@@ -1,72 +1,88 @@
-
 <!DOCTYPE HTML>
-<html lang="en">
+<html lang= "en">
 <head> 
-    <link rel="stylesheet" href="Sustainability.css" >
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    <script src="Scripts/apps.js" defer></script>
     <title>Sign Up</title>
-    <meta name = "viewport" content="width=device-width, initial-scale=1" >
-    <meta charset="UTF-8">
-    <meta name="Author" content="Group M11">
+    <meta name= "viewport" content="width=device-width, initial-scale=1">
+    <meta charset= "UTF-8">
+    <link rel= "stylesheet" href= "Sustainability.css">
+    <link rel= "stylesheet" href= "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <script src= "Scripts/apps.js" defer></script>
+    <meta name= "Author" content= "Group M11">
 </head>
-
 <body>
+    <a href = "#main-content" class = "skip-link">
+        Skip to main content
+    </a>
     <div id="wrapper">
         <header>
-            <h1>Sign Up Page</h1>
-                <a id="icon"><i class="fa fa-bars"></i></a>
-            
-            
-        </header>
-        <button id="increaseText">Increase Text</button>
-        <button id="decreaseText">Decrease Text</button>
-        <button id="darkMode">Dark Mode</button>
-        <button id="highContrast">High Contrast</button>
-        <button id="reset">Reset Settings</button>
-        <nav>
+            <h1>Sign Up</h1>
+            <a id="icon"><i class = "fa fa-bars"></i></a>
+            <nav>
                 <ul>
-                <li ><a href="index.html">Home</a></li>
-                <li><a href="UNGoals.html">UN Goals</a></li>
-                <li class = "active"><a href="Signup.html">Sign Up</a></li>
-                <li>
-                    <div class = "drop">
-                        <a href="UNGoals.html">Goals</a>
-                        <div class = "dropdown">
-                            <a href="Consumption.html">Consumption</a>
-                            <a href="Hunger.html">Hunger</a>
-                            <a href="Industry.html">Industry</a>
+                    <li><a href = "index.html">Home</a></li>
+                    <li><a href = "Info.html">Team Info</a></li>
+                    <li class = "active"><a href="Signup.html">Sign Up</a></li>
+                    <li>
+                        <div class= "drop">
+                            <a href= "UNGoals.html">Goals</a>
+                            <div class= "dropdown">
+                                <a href= "Consumption.html">Consumption</a>
+                                <a href= "Hunger.html">Hunger</a>
+                                <a href= "Industry.html">Industry</a>
+                            </div>
                         </div>
-                    </div>
-                </li> 
+                    </li> 
                 </ul>
-        </nav>
+            </nav>
+            <div class= "settings-container">
+                <button id= "settingsButton">⚙</button>
+                <div id= "accessibilityPanel" hidden>
+                    <h2>Accessibility Settings</h2>
+                    <button id= "increaseText">Increase Text</button>
+                    <button id= "decreaseText">Decrease Text</button>
+                    <button id= "darkMode">Dark Mode</button>
+                    <button id= "highContrast">High Contrast</button>
+                    <button id= "spacing">Increase Text Spacing</button>
+                    <button id= "reset">Reset Settings</button>
+                </div>
+            </div>
+        </header>
     </div>
 
-    <main>
+    <main id= "main-content">
         <h3>Sign Up</h3>
         <section>
-            <form id = "myForm" action = "/contact"  method = "post">
+            <form id="myForm" action= "/contact" method="post">
                 <fieldset>
                     <legend>Contact Form</legend>
-                    <label for="name">Name*:</label>
-                    <input type = "text" id = "name" name = "name" required></input>
-                    <label for = "email">Email*:</label>
-                    <input type = "email" id = "email" name = "email" required></input>
-                    <label for = "message">Message*:</label>
-                    <textarea id = "message" rows = "4" cols= "50" required></textarea>
-                    <input type = "submit" value = "Send Message" name = "message" >
-                    <p class = "confirmMessage">* Required Field</p>
-                </fieldset>
 
+                    <label for= "name">Name*:</label>
+                    <input type="text" id="name" name="name" required>
+
+                    <label for= "email">Email*:</label>
+                    <input type= "email" id="email" name="email" required>
+
+                    <label for= "message">Message*:</label>
+                    <textarea id= "message" rows= "4" cols= "50" required></textarea>
+
+                    <input type= "submit" value= "Send Message" name= "message">
+                    <p class= "confirmMessage">* Required Field</p>
+                </fieldset>
             </form>
         </section>
     </main>
-    <footer>
-        <p>Copyright © 2026</p>
-        <p><a href="mailto:hege@example.com">Send Email Here</a></p>
-    </footer>
+
+<footer>
+    <p>Sustainability project 2026 ©</p>
+    <p><a href="mailto:hege@example.com">Send Email Here</a></p>
+    <div class="footerContent">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="Info.html">Team Info</a></li>
+            <li><a href="Signup.html">Sign Up</a></li>
+            <li><a href="UNGoals.html">Goals</a></li>
+        </ul>
+    </div>
+</footer>
 </body>
-
-
 </html>
