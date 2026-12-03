@@ -265,10 +265,10 @@ section {
 }
 
 
-.active{
-    
-    display:none;
+.active {
+    text-decoration: underline;
 }
+
 .services{
     margin-right: 10px;
     
