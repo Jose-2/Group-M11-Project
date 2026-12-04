@@ -120,3 +120,15 @@ try{
     catch(err){
     console.log(err.name);
 }
+
+//Hamburger 
+document.addEventListener("DOMContentLoaded", function() {
+    const icon = document.getElementById("icon");
+    const navList = document.querySelector("nav ul");
+
+    if (icon && navList) {
+        icon.addEventListener("click", function() {
+            navList.classList.toggle("shownav");
+        });
+    }
+});

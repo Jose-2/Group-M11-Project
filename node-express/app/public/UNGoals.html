@@ -1,93 +1,131 @@
 <!DOCTYPE HTML>
 <html lang="en">
 <head> 
-    <title>Sustainability</title>
-    <meta name = "viewport" content="width=device-width, initial-scale=1" >
-    <meta charset="UTF-8">
-    <link rel="stylesheet" href="Sustainability.css" >
-    <script src="Scripts/apps.js" defer></script>
-    <meta name="Author" content="Group M11">
+    <title>UN Goals Overview</title>
+    <meta name= "viewport" content= "width=device-width, initial-scale=1">
+    <meta charset= "UTF-8">
+    <link rel= "stylesheet" href= "Sustainability.css">
+    <script src= "Scripts/apps.js" defer></script>
+    <meta name= "Author" content= "Group M11">
 </head>
 <body>
-    <nav>
+    <a href = "#main-content" class = "skip-link">
+
+    </a>
+    <div id = "wrapper">
+        <header>
+            <h1>UN Goals</h1>
+            <a id = "icon"><i class="fa fa-bars"></i></a>
+            <nav>
                 <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="Info.html">Team Info</a></li>
-                <li><a href="Signup.html">Sign Up</a></li>
-                <li>
-                    <div class = "drop">
-                        <a href="UNGoals.html">Goals</a>
-                        <div class = "dropdown">
-                            <a href="Consumption.html">Consumption</a>
-                            <a href="Hunger.html">Hunger</a>
-                            <a href="Industry.html">Industry</a>
+                    <li><a href = "index.html">Home</a></li>
+                    <li><a href="Info.html">Team Info</a></li>
+                    <li><a href="Signup.html">Sign Up</a></li>
+                    <li>
+                        <div class="drop">
+                            <a href="UNGoals.html" class="active">Goals</a>
+                            <div class="dropdown">
+                                <a href="Consumption.html">Consumption</a>
+                                <a href="Hunger.html">Hunger</a>
+                                <a href="Industry.html">Industry</a>
+                            </div>
                         </div>
-                    </div>
-                </li> 
+                    </li> 
                 </ul>
-        </nav>
-        <main>
+            </nav>
+            <div class="settings-container">
+                <button id="settingsButton">⚙</button>
+                <div id="accessibilityPanel" hidden>
+                    <h2>Accessibility Settings</h2>
+                    <button id="increaseText">Increase Text</button>
+                    <button id="decreaseText">Decrease Text</button>
+                    <button id="darkMode">Dark Mode</button>
+                    <button id="highContrast">High Contrast</button>
+                    <button id="spacing">Increase Text Spacing</button>
+                    <button id="reset">Reset Settings</button>
+                </div>
+            </div>
+        </header>
+    </div>
+
+    <main id="main-content">
+
+
         <section>
-            <article >
+            <article>
                 <figure>
                     <img src="" alt="UN Goals">
                     <figcaption>
                         <h3>UN Goals Overview</h3>
-                        <p>This is about what kind UN Goals we found to be most worthwhile to be presented on</p>
+                        <p>This is about what kind of UN Goals we found to be most worthwhile to present on this website.</p>
                     </figcaption>
                 </figure>
-                </article>
-            <section>
-            <article class="services">
-                <div class="container">
-                    <div class="card">
-                        <div class="face front">
-                            <img src="" alt="Main Image">
-                        <h2>Consumption</h2>
-                    </div>
-                        <div class="face back">
-                            <h2>Overview</h2>
-                            <p>Stuff here:</p>
-                        </div>
-                    </div>
-                </div>
-                </article>
-            <article class="services">
-                <div class="container">
-                    <div class="card">
-                        <div class="face front">
-                            <img src="" alt="Main Image">
-                        <h2>Hunger</h2>
-                        </div>
-                        <div class="face back">
-                            <h2>Overview</h2>
-                            <p>Stuff here:</p>
-                        </div>
-                    </div>
-                </div>
-                
             </article>
+        </section>
+
+
+        <section>
             <article class="services">
                 <div class="container">
                     <div class="card">
                         <div class="face front">
-                            <img src="" alt="Main Image">
-                        <h2>Industry</h2>
-                    </div>
+                            <img src="" alt="Consumption">
+                            <h2>Consumption</h2>
+                        </div>
                         <div class="face back">
                             <h2>Overview</h2>
-                            <p>Stuff here:</p>
+                            <p>Stuff here about Sustainable Consumption.</p>
+                            <a href="Consumption.html">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <article class="services">
+                <div class="container">
+                    <div class="card">
+                        <div class="face front">
+                            <img src="" alt="Hunger">
+                            <h2>Hunger</h2>
+                        </div>
+                        <div class="face back">
+                            <h2>Overview</h2>
+                            <p>Stuff here about Zero Hunger.</p>
+                            <a href="Hunger.html">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <article class="services">
+                <div class="container">
+                    <div class="card">
+                        <div class="face front">
+                            <img src="" alt="Industry">
+                            <h2>Industry</h2>
+                        </div>
+                        <div class="face back">
+                            <h2>Overview</h2>
+                            <p>Stuff here about Industry & Innovation.</p>
+                            <a href="Industry.html">Learn More</a>
                         </div>
                     </div>
                 </div>
             </article>
         </section>
-    </section>
-    </main>
-    <footer>
-        <p>Copyright © 2026 UN project</p>
-        <p><a href="mailto:hege@example.com">Send Email Here</a></p>
-    </footer>
 
+    </main>
+
+    <footer>
+        <p>Sustainability project 2026 ©</p>
+        <div class="footerContent">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="Info.html">Team Info</a></li>
+                <li><a href="Signup.html">Sign Up</a></li>
+                <li><a href="UNGoals.html">Goals</a></li>
+            </ul>
+        </div>
+    </footer>
 </body>
 </html>
