@@ -1,12 +1,16 @@
-
+/*
+        SIGN-UP FORM
+*/
 try{
     let myForm = document.querySelector('#myForm');
     let myName = document.querySelector('#name');
     let myEmail = document.querySelector('#email');
     let message = document.querySelector('#message');
-    //let confirmMessage = document.querySelector('.confirmMessage');
+
     if(myForm){
+        // Handle for submission
     myForm.addEventListener('submit', (e)=>{
+
         e.preventDefault();
         
         const formBody = {
@@ -20,22 +24,30 @@ try{
         const requestHeaders = {
             "Content-Type" : "application/json"
         };
+        // Send the form information to the server
         fetch('/contact', {
-            method: 'POST',
-            headers: requestHeaders,
-            body: JSON.stringify(formBody)
+        method: 'POST',
+        headers: requestHeaders,
+        body: JSON.stringify(formBody)
         })
-        .then(response => response.json())
-        .then((responsedata) => {
-            console.log("reidrect url is:",responsedata.redirect);
-            window.location.href = responsedata.redirect;
-            
-    
+        .then(response => {
+            //Checks whether the form submissions was successful
+            if (!response.ok) {
+                throw new Error('Form submission failed');
+            }
+            return response.json();
+        })
+        .then(data => {
+            //Redirects the user to an EJS file to confirm success of form
+            window.location.href = data.redirect;
+        })
+        .catch(error => {
+            console.error('Error submitting form:', error);
         });
-    
+            
 
 
-    });
+        });
     }
    
 }
@@ -43,90 +55,95 @@ try{
     console.log(err.name);
 }
 const goalButton = document.getElementById("goalButton");
-try{
-    const settingsButton = document.getElementById("settingsButton");
-    const accessibilityPanel = document.getElementById("accessibilityPanel");
 
-    settingsButton.addEventListener("click", function() {
+const settingsButton = document.getElementById("settingsButton");
+const accessibilityPanel = document.getElementById("accessibilityPanel");
 
-        accessibilityPanel.hidden = !accessibilityPanel.hidden;
+settingsButton.addEventListener("click", function() {
 
-        settingsButton.setAttribute(
-            "aria-expanded",
-            !accessibilityPanel.hidden
-        );
+    accessibilityPanel.hidden = !accessibilityPanel.hidden;
 
-    });
-    let increaseText = document.getElementById("increaseText");
-    let decreaseText = document.getElementById("decreaseText");
-    let darkMode = document.getElementById("darkMode");
-    let highContrast = document.getElementById("highContrast");
-    let reset = document.getElementById("reset");
-    let textSize = 16;
-    increaseText.addEventListener("click",()=>{
-        changeTextSize("increase");
-    });
+    settingsButton.setAttribute(
+        "aria-expanded",
+        !accessibilityPanel.hidden
+    );
 
-    decreaseText.addEventListener("click",()=> {
-        changeTextSize("decrease");
-    });
+});
 
-    darkMode.addEventListener("click", ()=> {
-        changeColour("dark");
-    });
+/*
+        ACCESSIBILITY SETTINGS
+*/
 
-    highContrast.addEventListener("click", ()=>{
-        changeColour("contrast");
-    });
+// Each details particular functions within settings
+let increaseText = document.getElementById("increaseText");
+let decreaseText = document.getElementById("decreaseText");
+let darkMode = document.getElementById("darkMode");
+let highContrast = document.getElementById("highContrast");
+let reset = document.getElementById("reset");
+let textSize = 16;
 
-    reset.addEventListener("click", ()=>{
-        resetSettings();
-    });
-    
+increaseText.addEventListener("click",()=>{
+    changeTextSize("increase");
+});
 
-    function changeTextSize(action) {
+decreaseText.addEventListener("click",()=> {
+    changeTextSize("decrease");
+});
 
-        if (action === "increase") {
-            textSize += 2;
-        }
+darkMode.addEventListener("click", ()=> {
+    changeColour("dark");
+});
 
-        if (action === "decrease" && textSize > 10) {
-            textSize -= 2;
-        }
+highContrast.addEventListener("click", ()=>{
+    changeColour("contrast");
+});
 
-        document.body.style.fontSize = textSize + "px";
+reset.addEventListener("click", ()=>{
+    resetSettings();
+});
+
+
+function changeTextSize(action) {
+
+    if (action === "increase") {
+        textSize += 2;
     }
 
-    function changeColour(mode) {
-
-        if (mode === "contrast") {
-            document.body.style.backgroundColor = "black";
-            document.body.style.color = "yellow";
-        }
-
-        if (mode === "dark") {
-            document.body.style.backgroundColor = "#222";
-            document.body.style.color = "white";
-        }
+    if (action === "decrease" && textSize > 10) {
+        textSize -= 2;
     }
 
-    function resetSettings() {
-        textSize = 16;
-        document.body.style.fontSize = "16px";
-        document.body.style.backgroundColor = "";
-        document.body.style.color = "";
-    }
-}
-    catch(err){
-    console.log(err.name);
+    document.body.style.fontSize = textSize + "px";
 }
 
-//Hamburger 
+function changeColour(mode) {
+
+    if (mode === "contrast") {
+        document.body.classList.add("high-contrast");
+    }
+
+    if (mode === "dark") {
+        document.body.classList.add("dark-mode");
+    }
+}
+
+function resetSettings() {
+    textSize = 16;
+    document.body.style.fontSize = "16px";
+    document.body.style.backgroundColor = "";
+    document.body.style.color = "";
+}
+
+/*
+        MOBILE NAVIGATION
+*/
+
 document.addEventListener("DOMContentLoaded", function() {
     const icon = document.getElementById("icon");
     const navList = document.querySelector("nav ul");
 
     if (icon && navList) {
+        // Toggle the mobile navigation menu
         icon.addEventListener("click", function() {
             navList.classList.toggle("shownav");
         });
