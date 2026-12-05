@@ -2,41 +2,46 @@
 <html lang="en">
 <head> 
     <title>Sustainability</title>
-    <meta name = "viewport" content="width=device-width, initial-scale=1" >
+    <meta name="viewport" content="width=device-width, initial-scale=1" >
     <meta charset="UTF-8">
+    <!-- Links the external CSS and JavaScript file -->
     <link rel="stylesheet" href="Sustainability.css" >
     <script src="Scripts/apps.js" defer></script>
     <meta name="Author" content="Group M11">
 </head>
 <body>
+    <!-- Allows keyboard users to skip directly to the main content -->
     <a href="#main-content" class="skip-link">
     Skip to main content
-</a>
-       <div id = "wrapper">
+    </a>
+
+    <!--Header and Navigation -->
+       <div id="wrapper">
         <header>
-            <h1 >Home Page</h1>
+            <h1>Home Page</h1>
+            <!-- Hamburger button for mobile navigation -->
+
                 <a id="icon">&#9776;<i class="fa fa-bars"></i></a>
             <nav>
                 <ul>
                 <li class="active" ><a href="index.html">Home</a></li>
                 <li><a href="Info.html">Team Info</a></li>
                 <li><a href="Signup.html">Sign Up</a></li>
-                <li>
-                    <div class = "drop">
+                <!-- Dropdown menu containing links to individual goals -->
+                <li class="drop">
                         <a href="UNGoals.html">Goals</a>
-                        <div class = "dropdown">
-                            <a href="Consumption.html">Consumption</a>
-                            <a href="Hunger.html">Hunger</a>
-                            <a href="Industry.html">Industry</a>
-                        </div>
-                    </div>
+                        <ul class="dropdown">
+                            <li><a href="Consumption.html">Consumption</a></li>
+                            <li><a href="Hunger.html">Hunger</a></li>
+                            <li><a href="Industry.html">Industry</a></li>
+                        </ul>
                 </li> 
                 </ul>
                 </nav>
+            <!-- Accessibility settings alloww users to customise the website-->
             <div class="settings-container">
-
             <button id="settingsButton">⚙</button>
-
+            <!-- Hidden panel containing accessibility options -->
             <div id="accessibilityPanel" hidden>
 
                 <h2>Accessibility Settings</h2>
@@ -56,11 +61,11 @@
         </header>
         </div>
         
-
-    <main id = "main-content">
+    <!-- Main page content detailing website contents-->
+    <main id="main-content">
         <section>
         
-        <article class ="main">  
+        <article class="main">  
         <p>Main Content</p>
         
         </article> 
@@ -68,11 +73,11 @@
             <img src="Assets/placeholder.png" alt="Main Image">
         </article>
         </section>
-        <br>
+    
         <section>
 
-        <article class ="main">
-            <h1>UN Development Goals</h1>
+        <article class="main">
+            <h2>UN Development Goals</h2>
             <p>Explore These Goals</p>
 
             <img src="Assets/placeholder.png" alt="Placeholder">
@@ -83,8 +88,8 @@
         </article>
         
             </section>
-            <br>
-        <section class = "scroll-container">
+        <!-- Scrolling Cards linking to individual goals -->    
+        <section class="scroll-container">
             <h2>Explore These Goals</h2>
             <ul>
             <li>
@@ -110,17 +115,17 @@
 
             </ul>
         </section>
-        <br>
-        <section class = "infoLayout">
+       <!-- Additional cards providing information about the project -->
+        <section class="infoLayout">
             <h2>Learn more about this project</h2>
-                <article class ="card">
+                <article class="card">
                     
                     <h3>Info Page </h3>
                     <p>This is about who did this project</p>
                     <a href="Info.html">Learn More</a>
                 </article>
-                <br>
-                <article class = "card">
+              
+                <article class="card">
                     <h3>Sign-Up </h3>  
                     <p>If you want more information on this you can sign up</p>
                     <a href="Signup.html">Sign-Up Here</a>
@@ -131,9 +136,10 @@
             Return to main content
             </a></p>
             </main>
+            <!-- Footer detailing naviigation links and copyright information-->
         <footer>
             <p>Sustainability project 2026 ©</p>
-            <div class= "footerContent">
+            <div class="footerContent">
                 <ul>
                 <li><a href="index.html">Home</a></li>
                 <li><a href="Info.html">Team Info</a></li>

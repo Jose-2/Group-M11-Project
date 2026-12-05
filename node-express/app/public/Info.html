@@ -2,41 +2,45 @@
 <html lang="en">
 <head> 
     <title>Team Info</title>
-    <meta name = "viewport" content = "width=device-width, initial-scale=1">
-    <meta charset = "UTF-8">
-    <link rel = "stylesheet" href = "Sustainability.css">
-    <script src = "Scripts/apps.js" defer></script>
-    <meta name = "Author" content="Group M11">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="UTF-8">
+    <!-- Links the external CSS and JavaScript file -->
+    <link rel="stylesheet" href="Sustainability.css">
+    <script src="Scripts/apps.js" defer></script>
+    <meta name="Author" content="Group M11">
 </head>
 <body>
-    <a href="#main-content" class = "skip-link">
-        Skip to main content
+     <!-- Allows keyboard users to skip directly to the main content -->
+     <a href="#main-content" class="skip-link">
+    Skip to main content
     </a>
-    
+     <!--Header and Navigation -->
     <div id="wrapper">
         <header>
             <h1>Team Info</h1>
+             <!-- Hamburger button for mobile navigation -->
             <a id="icon">&#9776;<i class="fa fa-bars"></i></a>
             <nav>
                 <ul>
-                    <li><a href = "index.html">Home</a></li>
-                    <li class = "active"><a href = "Info.html">Team Info</a></li>
-                    <li><a href = "Signup.html">Sign Up</a></li>
-                    <li>
-                        <div class = "drop">
-                            <a href = "UNGoals.html">Goals</a>
-                            <div class = "dropdown">
-                                <a href = "Consumption.html">Consumption</a>
-                                <a href = "Hunger.html">Hunger</a>
-                                <a href = "Industry.html">Industry</a>
-                            </div>
-                        </div>
-                    </li> 
+                    <li><a href="index.html">Home</a></li>
+                    <li class="active"><a href="Info.html">Team Info</a></li>
+                    <li><a href="Signup.html">Sign Up</a></li>
+                     <!-- Dropdown menu containing links to individual goals -->
+                <li class="drop">
+                        <a href="UNGoals.html">Goals</a>
+                        <ul class="dropdown">
+                            <li><a href="Consumption.html">Consumption</a></li>
+                            <li><a href="Hunger.html">Hunger</a></li>
+                            <li><a href="Industry.html">Industry</a></li>
+                        </ul>
+                </li> 
                 </ul>
             </nav>
-            <div class = "settings-container">
-                <button id = "settingsButton">⚙</button>
-                <div id = "accessibilityPanel" hidden>
+             <!-- Accessibility settings alloww users to customise the website-->
+            <div class="settings-container">
+                <button id="settingsButton">⚙</button>
+                <!-- Hidden panel containing accessibility options -->
+                <div id="accessibilityPanel" hidden>
                     <h2>Accessibility Settings</h2>
                     <button id="increaseText">Increase Text Size</button>
                 <button id="decreaseText">Decrease Text Size</button>
@@ -47,28 +51,28 @@
             </div>
         </header>
     </div>
-
-    <main id = "main-content">
+     <!-- Main page content detailing website contents-->
+    <main id="main-content">
         <h1>Group Members</h1>
-        <p id = "mypara"></p><br>
+        <p id="mypara"></p>
 
         <section>
-            <article class = "card">
+            <article class="card">
                 <h2>Jose Rodrigues</h2>
                 <p>Project Lead: I have contributed on all pages etc.</p>
             </article>
 
-            <article class = "card">
+            <article class="card">
                 <h2>Rares Gamanescu</h2>
                 <p></p>
             </article>
 
-            <article class = "card">
+            <article class="card">
                 <h2>Jack Stubbs</h2>
                 <p></p>
             </article>
 
-            <article class = "card">
+            <article class="card">
                 <h2>Bayley Squires</h2>
                 <p>a shadow on the wall ¯\_(ツ)_/¯</p>
             </article>
@@ -117,15 +121,15 @@
             </tr>
         </table>
     </main>
-
+     <!-- Footer detailing naviigation links and copyright information-->
     <footer>
         <p>Sustainability project 2026 ©</p>
         <div class="footerContent">
             <ul>
-                <li><a href = "index.html">Home</a></li>
-                <li><a href = "Info.html">Team Info</a></li>
-                <li><a href = "Signup.html">Sign Up</a></li>
-                <li><a href = "UNGoals.html">Goals</a></li>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="Info.html">Team Info</a></li>
+                <li><a href="Signup.html">Sign Up</a></li>
+                <li><a href="UNGoals.html">Goals</a></li>
             </ul>
         </div>
     </footer>

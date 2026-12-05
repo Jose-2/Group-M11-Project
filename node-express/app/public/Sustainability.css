@@ -186,6 +186,18 @@ button{
     display: none;
 }
 
+/* Dark mode accessibility setting */
+body.dark-mode {
+    background-color: #222;
+    color: white;
+}
+
+/* High contrast accessibility setting */
+body.high-contrast {
+    background-color: black;
+    color: yellow;
+}
+
 .settings-container {   
     
     position: relative;

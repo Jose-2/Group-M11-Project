@@ -7,33 +7,40 @@ const filepath = path.join(__dirname,'public','Submission.json');
 const helmet = require('helmet');
 
 
-//security: add keys and digital certificates
+
 app.use(helmet());
 
 
 app.set('view engine', 'ejs');
 
+// Allow the server to process JSON requests
+app.use(express.json({ limit: '10kb' }));
+
 app.use(express.json());
-app.use(express.urlencoded({ extended: true }))
+app.use(express.urlencoded({ extended: true, limit: '10kb' }))
 app.use(express.static('public'));
+
+/*
+        HOMEPAGE ROUTE
+*/
 app.get('/', (req, res) => {
     res.sendFile('Index.html', (err)=>{
         
-    if (err)
-        console.log(err);
-   })
+    // Pass any file errors to the error handler
+    if (err) {
+        next(err);
+    }
+    })
 
 });
 
-//CHeck the minimum requirements
 
+/*
+        CONTACT FORM SUBMISSION
+*/
 
 app.post("/contact", (req,res)=>{
-    console.log(req.body);
-    //if (/\d/.test(req.body.name)){
-      //  return res.status(400).json({error: "Names should not have numbers"});
 
-   // }
     const formdata = {
         name: req.body.name,
         email: req.body.email,
@@ -43,12 +50,21 @@ app.post("/contact", (req,res)=>{
     res.json({redirect: '/Sign-Up'});
    
 });
+
+/*
+        SIGN-UP CONFIRMATION PAGE
+*/
+// Display the submitted information using an EJS template
 app.get('/Sign-Up',(req,res)=>{
     console.log("hello");
     const data = JSON.parse(fs.readFileSync(filepath,'utf8'));
     res.render('Sign-Up', {name: data.name , email: data.email , message: data.message});
 
 })
+
+/*
+        SERVER START
+*/
 app.listen(port, () => {
     console.log(`Server is running on http://localhost:${port}`);
 });
