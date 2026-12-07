@@ -113,7 +113,7 @@ function changeTextSize(action) {
         textSize -= 2;
     }
 
-    document.body.style.fontSize = textSize + "px";
+    document.documentElement.style.fontSize = textSize + "px";
 }
 
 function changeColour(mode) {
@@ -129,7 +129,7 @@ function changeColour(mode) {
 
 function resetSettings() {
     textSize = 16;
-    document.body.style.fontSize = "16px";
+    document.documentElement.style.fontSize = "16px";
     document.body.classList.remove("dark-mode", "high-contrast");
 }
 
