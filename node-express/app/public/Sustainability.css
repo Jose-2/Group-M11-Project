@@ -342,7 +342,7 @@ main section .card{
     display: block;
     justify-content: center;
     overflow: hidden;
-    width: 100%;
+    flex: 0 1 280px;
 
 }
 
