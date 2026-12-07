@@ -1,20 +1,42 @@
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;500&display=swap');
 
 /*
+        COLOUR VARIABLES
+*/
+:root{
+    --bg: #F8F9FA;
+    --text: #1A1A1A;
+    --card: #ffffff;
+}
+
+body.dark-mode{
+    --bg: #121212;
+    --text: #F1F1F1;
+    --card: #1E1E1E;
+}
+
+body.high-contrast{
+    --bg: #000000;
+    --text: #FFFF00;
+    --card: #000000;
+}
+
+/*
         GENERAL STYLES
 */
+
 body{
     font-family: 'Open Sans', sans-serif;
-    color:#1A1A1A;
-    background-color: #F8F9FA;
+    color: var(--text);
+    background-color: var(--bg);
     font-size: 16px;
     letter-spacing: 0.5px;
     word-spacing: 2px;
     line-height: 1.6;
     margin: 0;
     padding: 0;
-   
 }
+
 p {
     margin-bottom: 20px;
     line-height: 1.7;
@@ -45,11 +67,6 @@ header{
     color: #1B4332;  
     padding: 15px 30px;
     
-}
-.title{
-    margin:0;
-    font-size: 28px;
-    color: white;
 }
 
 nav ul{
@@ -107,7 +124,7 @@ button:focus-visible {
 }
 .drop a:hover{
     background-color: #95D5B2;
-   
+    color: #1B4332;
 }
 .dropdown {
     display: none;
@@ -116,15 +133,15 @@ button:focus-visible {
     min-width: 160px;
     
 }
-.dropdown a{  
-    color: black;  
+.dropdown a{
+    color: var(--text);
     padding: 20px 16px;
     text-decoration: none;
     display: block;
-    background-color: #ffffff;
+    background-color: var(--card);
     border: 3px solid #7f869a;
     border-radius: 5px;
-    
+
 
 }
 .drop:hover .dropdown{
@@ -148,16 +165,6 @@ button{
     text-align: center;
     
 }
-.accessibility {
-    padding: 15px;
-    background-color: #eeeeee;
-    text-align: center;
-}
-.accessibility button {
-    padding: 10px;
-    margin: 5px;
-    display: inline;
-}
 
 
 #accessibilityPanel {
@@ -165,6 +172,7 @@ button{
     right:0;
     top: 100%;
     width: 220px;
+    max-width: 90vw;
     padding: 15px;
     background-color: white;
     color: black;
@@ -186,27 +194,11 @@ button{
     display: none;
 }
 
-/* Dark mode accessibility setting */
-body.dark-mode {
-    background-color: #222;
-    color: white;
-}
-
-/* High contrast accessibility setting */
-body.high-contrast {
-    background-color: black;
-    color: yellow;
-}
 
 .settings-container {   
     
     position: relative;
     margin: 0;
-}
-.spacing {
-    line-height: 1.8;
-    letter-spacing: 2px;
-    word-spacing: 4px;
 }
 
 /*
@@ -217,6 +209,10 @@ main {
     margin: auto;
     padding: 25px;
     box-sizing: border-box; 
+}
+
+main h2{
+    text-align: center;
 }
 
 #main-content{
@@ -236,8 +232,8 @@ main {
    
    
 }
-section {
-    margin: 30px auto ;
+section{
+    margin: 30px auto;
     text-align: center;
     box-sizing: border-box;
     border-radius: 12px;
@@ -245,7 +241,7 @@ section {
     justify-content: center;
     flex-wrap: wrap;
     gap: 20px;
-    background-color: #F8F9FA;
+    background-color: var(--bg);
 }
 
 main section {
@@ -259,15 +255,19 @@ main section {
 .scroll-container {
     width: 100%;
     padding: 40px 20px;
+
     background: linear-gradient(
         to top, #2D6A4F, #95D5B2
     );
+
     display: block;
     border-radius: 16px;
 }
-.scroll-container h1,h2 {
+.scroll-container h1,
+.scroll-container h2{
     text-align: center;
-    
+    color: #1B4332;
+
 }
 
 .scroll-container ul {
@@ -280,19 +280,20 @@ main section {
     scroll-snap-type: x mandatory;
 }
 
-.scroll-container li {
+.scroll-container li{
     flex: 0 0 260px;
     min-height: 200px;
     object-fit: cover;
     box-sizing: border-box;
-    background-color: white;
+    background-color: var(--card);
+    color: var(--text);
     border: 1px solid #dddddd;
     border-radius: 15px;
     box-shadow: 0 4px 12px rgba(0,0,0,0.1);
     padding: 20px;
     scroll-snap-align: start;
     transition: transform 0.3s ease;
-                
+
 }
 
 .scroll-container li:hover {
@@ -319,24 +320,25 @@ main section {
 }
 
 .card{
-    background-color: #ffffff;
+    background-color: var(--card);
+    color: var(--text);
     padding: 25px;
     border-radius: 12px;
     width: 280px;
     box-sizing: border-box;
 }
 
-main section .card {
+main section .card{
     width: 220px;
     min-height: 160px;
-    background-color: #ffffff;
+    background-color: var(--card);
+    color: var(--text);
     padding: 20px;
     border-radius: 12px;
     box-sizing: border-box;
     text-align: center;
 }
 .services{
-    margin-right: 10px;
     display: inline-flex;
     justify-content: center;
     overflow: hidden;
@@ -379,6 +381,7 @@ main section .card {
 }
 .front {
     background: #95D5B2;
+    color: #1A1A1A;
 }
 
 .back {
@@ -397,11 +400,15 @@ main section .card {
 /*
         TABLES
 */
-table, th, td {
-    
-    
+table{
+    border-collapse: collapse;
+    width: 100%;
+}
+
+
+table, th, td{
     text-align: center;
-  border:1px solid black;
+    border: 1px solid var(--text);
 }
 
 /*
@@ -431,6 +438,9 @@ input, textarea{
     width: 95%;
     padding: 10px;
     margin: 0px 5px 0px 5px;
+    box-sizing: border-box;
+    background-color: var(--card);
+    color: var(--text);
     border-width: 1px;
     border-color: dodgerblue;
 }
@@ -443,17 +453,16 @@ label{
 input[type = "submit"]{
     background-color: #2D6A4F;
     color: #fff;
-    margin: 2% 40% 2% 40%;
+    margin: 16px auto;
     padding: 6px 10px 6px 10px;
     font-weight: 700;
     font-size: 16px;
     border: 2px;
     border-color: #2D6A4F;
+    width: auto;
     min-width: 150px;
     border-radius: 10px;
     cursor: pointer;
-
-
 }
 /*
         SKIP LINK
@@ -486,114 +495,159 @@ footer{
 
 
 .footerContent li{
-    color:#000000;
     list-style: none;
     display: inline;
+}
+footer a{
+    color: #F8F9FA;
 }
 /*
 MOBILE RESPONSIVENESS
 */
 @media only screen and (max-width:786px){
     header{
-        min-height: 120px;
-        height: auto;
+        position: relative;
+        flex-wrap: wrap;
+        min-height: 0;
         padding: 15px;
     }
-    header h1{
-        display: inline-block;
-        line-height: 50%;
-    }
-    
+header h1{
+    flex: 1 1 100%;
+    font-size: 1.25rem;
+}
     section{
         display: block;
     }
-    #icon {
-        float: right;
+    /* Hamburger and settings side by side */
+    .settings-container{
+        order: 2;
+        position: relative;
+        right: auto;
+        margin: 0 10px 0 auto;
+    }
+    #icon{
+        order: 3;
+        float: none;
         display: block;
-        background-color: #7f869a;
+        background-color: #2D6A4F;
+        color: #ffffff;
+        opacity: 1;
         padding: 8px 12px;
-        opacity: 0.8;
         cursor: pointer;
         border-radius: 4px;
+        text-decoration: none;
     }
 
-    nav {
+    nav{
+        order: 4;
         position: absolute;
-        right: 10px;
-        top: 60px;
-        width: 200px;
+        top: 100%;
+        left: 0;
+        right: 0;
+        width: auto;
         z-index: 100;
     }
 
-    nav ul {
-        height: 0;
-        overflow: hidden;
-        background-color: #95D5B2;
-        border-radius: 8px;
-    }
-
-    nav ul.shownav {
-        height: auto;
+    nav > ul{
+        display: none;
+        flex-direction: column;
+        gap: 0;
         padding: 10px 0;
-
+        background-color: #95D5B2;
+        border-radius: 0 0 8px 8px;
     }
-    nav ul li {
+
+    nav > ul.shownav{
+        display: flex;
+    }
+
+    nav ul li{
         display: block;
         width: 100%;
+        box-sizing: border-box;
         padding: 12px 15px;
         text-align: left;
         font-size: 16px;
-
     }
 
-    nav ul li a {
+    nav ul li a{
         color: #1B4332;
         display: block;
     }
 
-    .dropdown a{
-        display: none;
-    }
-
-
     .drop{
         display: block;
-        width: 100%;
-        padding: 12px 15px;
-        text-align: left;
-        font-size: 16px;
-
     }
-     .scroll-container ul {
+
+    /* Goals dropdown shown inside the hamburger menu */
+    .dropdown{
+        display: block;
+        position: static;
+        min-width: 0;
+        padding: 0 0 0 15px;
+    }
+
+    .dropdown a{
+        display: block;
+        background-color: transparent;
+        border: none;
+        padding: 10px 16px;
+        color: #1B4332;
+    }
+
+    .scroll-container ul{
         gap: 20px;
         padding: 15px 5px;
     }
 
-    .scroll-container li {
+    .scroll-container li{
         border-radius: 12px;
     }
 
-    
+    main section .card{
+        margin: 0 auto 20px;
+    }
 
     .services{
-        width: 92%;
-        background-color: white;
-        padding: 24px 11px 24px 11px;
-        margin: auto auto 20px 15px;
+        display: block;
+        width: 100%;
+        background-color: var(--card);
+        padding: 20px 12px;
+        margin: 0 auto 20px;
         box-sizing: border-box;
         border-radius: 20px;
         font-size: small;
+        overflow: visible;
     }
 
+    /* Flip cards rely on hover; show both faces stacked on touch screens */
+    .container{
+        width: 100%;
+        max-width: 280px;
+        height: auto;
+        perspective: none;
+        margin: 0 auto;
+    }
 
-    .settings-container {
-        right: 10%;
-        position: absolute;
-        display: block;
-        margin: 10px;
-}
-    
-    
-    
+    .container .card{
+        height: auto;
+        transform: none;
+        transform-style: flat;
+    }
+
+    .container:hover .card{
+        transform: none;
+    }
+
+    .face{
+        position: static;
+        height: auto;
+        backface-visibility: visible;
+        margin-bottom: 10px;
+    }
+
+    .back{
+        transform: none;
+    }
 }
 

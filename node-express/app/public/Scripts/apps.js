@@ -130,8 +130,7 @@ function changeColour(mode) {
 function resetSettings() {
     textSize = 16;
     document.body.style.fontSize = "16px";
-    document.body.style.backgroundColor = "";
-    document.body.style.color = "";
+    document.body.classList.remove("dark-mode", "high-contrast");
 }
 
 /*
