@@ -339,10 +339,11 @@ main section .card{
     text-align: center;
 }
 .services{
-    display: inline-flex;
+    display: block;
     justify-content: center;
     overflow: hidden;
-    
+    width: 100%;
+
 }
 
 
@@ -515,8 +516,16 @@ header h1{
     flex: 1 1 100%;
     font-size: 1.25rem;
 }
-    section{
-        display: block;
+    section:not(.scroll-container) {
+        display: flex;
+        flex-direction: column;
+        gap: 18px;
+    }
+    section:not(.scroll-container) > h2 {
+        display: none;
+    }
+    .scroll-container {
+        display: none;
     }
     /* Hamburger and settings side by side */
     .settings-container{
@@ -567,7 +576,7 @@ header h1{
         box-sizing: border-box;
         padding: 12px 15px;
         text-align: left;
-    font-size: 1rem;
+        font-size: 1rem;
     }
 
     nav ul li a{
@@ -616,8 +625,14 @@ header h1{
         margin: 0 auto 20px;
         box-sizing: border-box;
         border-radius: 20px;
-    font-size: 0.875rem;
+        font-size: 0.875rem;
         overflow: visible;
+    }
+    .services figure {
+        display: grid;
+        grid-template-columns: 40% 60%;
+        align-items: center;
+        margin: 0;
     }
 
     /* Flip cards rely on hover; show both faces stacked on touch screens */
