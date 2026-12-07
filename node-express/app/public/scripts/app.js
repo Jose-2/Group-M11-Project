@@ -1,57 +1,54 @@
 /*
         SIGN-UP FORM
 */
-try{
+try {
     let myForm = document.querySelector('#myForm');
     let myName = document.querySelector('#name');
     let myEmail = document.querySelector('#email');
     let message = document.querySelector('#message');
 
-    if(myForm){
+    if (myForm) {
         // Handle for submission
-    myForm.addEventListener('submit', (e)=>{
+        myForm.addEventListener('submit', (e) => {
 
-        e.preventDefault();
-        
-        const formBody = {
-            name:myName.value,
-            email:myEmail.value,
-            message:message.value
-        };
-        
+            e.preventDefault();
 
-    
-        const requestHeaders = {
-            "Content-Type" : "application/json"
-        };
-        // Send the form information to the server
-        fetch('/contact', {
-        method: 'POST',
-        headers: requestHeaders,
-        body: JSON.stringify(formBody)
-        })
-        .then(response => {
-            //Checks whether the form submissions was successful
-            if (!response.ok) {
-                throw new Error('Form submission failed');
-            }
-            return response.json();
-        })
-        .then(data => {
-            //Redirects the user to an EJS file to confirm success of form
-            window.location.href = data.redirect;
-        })
-        .catch(error => {
-            console.error('Error submitting form:', error);
-        });
-            
+            const formBody = {
+                name: myName.value,
+                email: myEmail.value,
+                message: message.value
+            };
+
+
+            const requestHeaders = {
+                "Content-Type": "application/json"
+            };
+            // Send the form information to the server
+            fetch('/contact', {
+                method: 'POST',
+                headers: requestHeaders,
+                body: JSON.stringify(formBody)
+            })
+                .then(response => {
+                    //Checks whether the form submissions was successful
+                    if (!response.ok) {
+                        throw new Error('Form submission failed');
+                    }
+                    return response.json();
+                })
+                .then(data => {
+                    //Redirects the user to an EJS file to confirm success of form
+                    window.location.href = data.redirect;
+                })
+                .catch(error => {
+                    console.error('Error submitting form:', error);
+                });
 
 
         });
     }
-   
-}
-    catch(err){
+
+} catch (err) {
     console.log(err.name);
 }
 const goalButton = document.getElementById("goalButton");
@@ -59,7 +56,7 @@ const goalButton = document.getElementById("goalButton");
 const settingsButton = document.getElementById("settingsButton");
 const accessibilityPanel = document.getElementById("accessibilityPanel");
 
-settingsButton.addEventListener("click", function() {
+settingsButton.addEventListener("click", function () {
 
     accessibilityPanel.hidden = !accessibilityPanel.hidden;
 
@@ -82,23 +79,23 @@ let highContrast = document.getElementById("highContrast");
 let reset = document.getElementById("reset");
 let textSize = 16;
 
-increaseText.addEventListener("click",()=>{
+increaseText.addEventListener("click", () => {
     changeTextSize("increase");
 });
 
-decreaseText.addEventListener("click",()=> {
+decreaseText.addEventListener("click", () => {
     changeTextSize("decrease");
 });
 
-darkMode.addEventListener("click", ()=> {
+darkMode.addEventListener("click", () => {
     changeColour("dark");
 });
 
-highContrast.addEventListener("click", ()=>{
+highContrast.addEventListener("click", () => {
     changeColour("contrast");
 });
 
-reset.addEventListener("click", ()=>{
+reset.addEventListener("click", () => {
     resetSettings();
 });
 
@@ -137,13 +134,13 @@ function resetSettings() {
         MOBILE NAVIGATION
 */
 
-document.addEventListener("DOMContentLoaded", function() {
+document.addEventListener("DOMContentLoaded", function () {
     const icon = document.getElementById("icon");
     const navList = document.querySelector("nav ul");
 
     if (icon && navList) {
         // Toggle the mobile navigation menu
-        icon.addEventListener("click", function() {
+        icon.addEventListener("click", function () {
             navList.classList.toggle("shownav");
         });
     }

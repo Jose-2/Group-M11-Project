@@ -1,0 +1,151 @@
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+    <title>Sustainability</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="UTF-8">
+    <!-- Links the external CSS and JavaScript file -->
+    <link rel="stylesheet" href="assets/style.css">
+    <script src="scripts/app.js" defer></script>
+    <meta name="Author" content="Group M11">
+</head>
+<body>
+    <!-- Allows keyboard users to skip directly to the main content -->
+    <a href="#main-content" class="skip-link">
+        Skip to main content
+    </a>
+
+    <!--Header and Navigation -->
+    <div id="wrapper">
+        <header>
+            <h1>Home Page</h1>
+            <!-- Hamburger button for mobile navigation -->
+
+            <a id="icon">&#9776;<i class="fa fa-bars"></i></a>
+            <nav>
+                <ul>
+                    <li class="active"><a href="index.html">Home</a></li>
+                    <li><a href="info.html">Team Info</a></li>
+                    <li><a href="signup.html">Sign Up</a></li>
+                    <!-- Dropdown menu containing links to individual goals -->
+                    <li class="drop">
+                        <a href="goals/">Goals</a>
+                        <ul class="dropdown">
+                            <li><a href="goals/consumption.html">Consumption</a></li>
+                            <li><a href="goals/hunger.html">Hunger</a></li>
+                            <li><a href="goals/industry.html">Industry</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+            <!-- Accessibility settings alloww users to customise the website-->
+            <div class="settings-container">
+                <button id="settingsButton">⚙</button>
+                <!-- Hidden panel containing accessibility options -->
+                <div id="accessibilityPanel" hidden>
+
+                    <h2>Accessibility Settings</h2>
+
+                    <button id="increaseText">Increase Text Size</button>
+                    <button id="decreaseText">Decrease Text Size</button>
+                    <button id="darkMode">Dark Mode</button>
+                    <button id="highContrast">High Contrast Mode</button>
+                    <button id="reset">Reset Settings</button>
+
+                </div>
+
+            </div>
+
+
+        </header>
+    </div>
+
+    <!-- Main page content detailing website contents-->
+    <main id="main-content">
+        <section>
+
+            <article class="main">
+                <p>Main Content</p>
+
+            </article>
+            <article>
+                <img src="assets/placeholder.png" alt="Main Image">
+            </article>
+        </section>
+
+        <section>
+
+            <article class="main">
+                <h2>UN Development Goals</h2>
+                <p>Explore These Goals</p>
+
+                <img src="assets/placeholder.png" alt="Placeholder">
+                <p>Explore These Goals</p>
+                <a href="goals/">
+                    <button id="goalButton">Explore Further</button>
+                </a>
+            </article>
+
+        </section>
+        <!-- Scrolling Cards linking to individual goals -->
+        <section class="scroll-container">
+            <h2>Explore These Goals</h2>
+            <ul>
+                <li>
+                    <img src="assets/placeholder.png" alt="Placeholder">
+                    <h3>Consumption</h3>
+
+                    <p>Description Here</p>
+                    <a href="goals/consumption.html">Learn More</a>
+                </li>
+                <li>
+                    <img src="assets/placeholder.png" alt="Placeholder">
+                    <h3>Hunger</h3>
+
+                    <p>Description Here</p>
+                    <a href="goals/hunger.html">Learn More</a>
+                </li>
+                <li>
+                    <img src="assets/placeholder.png" alt="Placeholder">
+                    <h3>Industry</h3>
+                    <p>Description Here</p>
+                    <a href="goals/industry.html">Learn More</a>
+                </li>
+
+            </ul>
+        </section>
+        <!-- Additional cards providing information about the project -->
+        <section class="infoLayout">
+            <h2>Learn more about this project</h2>
+            <article class="card">
+
+                <h3>Info Page </h3>
+                <p>This is about who did this project</p>
+                <a href="info.html">Learn More</a>
+            </article>
+
+            <article class="card">
+                <h3>Sign-Up </h3>
+                <p>If you want more information on this you can sign up</p>
+                <a href="signup.html">Sign-Up Here</a>
+            </article>
+
+        </section>
+        <p><a href="#main-content">
+            Return to main content
+        </a></p>
+    </main>
+    <!-- Footer detailing naviigation links and copyright information-->
+    <footer>
+        <p>Sustainability project 2026 ©</p>
+        <div class="footerContent">
+            <ul>
+                <li><a href=".">Home</a></li>
+                <li><a href="info.html">Team Info</a></li>
+                <li><a href="signup.html">Sign Up</a></li>
+                <li><a href="goals/">Goals</a></li>
+            </ul>
+        </div>
+    </footer>
+</body>
+</html>

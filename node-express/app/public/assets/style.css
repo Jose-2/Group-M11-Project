@@ -3,19 +3,19 @@
 /*
         COLOUR VARIABLES
 */
-:root{
+:root {
     --bg: #F8F9FA;
     --text: #1A1A1A;
     --card: #ffffff;
 }
 
-body.dark-mode{
+body.dark-mode {
     --bg: #121212;
     --text: #F1F1F1;
     --card: #1E1E1E;
 }
 
-body.high-contrast{
+body.high-contrast {
     --bg: #000000;
     --text: #FFFF00;
     --card: #000000;
@@ -25,7 +25,7 @@ body.high-contrast{
         GENERAL STYLES
 */
 
-body{
+body {
     font-family: 'Open Sans', sans-serif;
     color: var(--text);
     background-color: var(--bg);
@@ -42,13 +42,15 @@ p {
     line-height: 1.7;
     text-align: center;
 }
-h1, h2, h3{
+
+h1, h2, h3 {
     font-family: 'Montserrat', sans-serif;
     font-weight: 700;
     line-height: 1.4;
     margin-bottom: 15px;
 }
-img{
+
+img {
     display: block;
     max-width: 100%;
     height: auto;
@@ -59,17 +61,17 @@ img{
         GENERAL HEADER CONTENT
 */
 
-header{
+header {
     display: flex;
     justify-content: space-between;
     align-items: center;
     background-color: #95D5B2;
-    color: #193E2E;  
+    color: #193E2E;
     padding: 15px 30px;
-    
+
 }
 
-nav ul{
+nav ul {
     display: flex;
     align-items: center;
     gap: 20px;
@@ -77,13 +79,15 @@ nav ul{
     padding: 0;
     margin: 0;
 }
-nav ul li{
+
+nav ul li {
     color: white;
     padding: 10px 15px;
-    
+
 
 }
-nav ul li a{
+
+nav ul li a {
     color: #193E2E;
     text-decoration: none;
     padding: 10px 16px;
@@ -105,35 +109,40 @@ button:focus-visible {
     outline: 3px solid #245C3A;
     outline-offset: 3px;
 }
+
 .active {
     text-decoration: underline;
 }
-#icon{
+
+#icon {
     display: none;
 }
 
 /*
         DROPDOWN
 */
-.drop{
-    
+.drop {
+
     display: inline-block;
-    position:relative;
-    
-    
+    position: relative;
+
+
 }
-.drop a:hover{
+
+.drop a:hover {
     background-color: #95D5B2;
     color: #193E2E;
 }
+
 .dropdown {
     display: none;
     position: absolute;
     right: 0;
     min-width: 160px;
-    
+
 }
-.dropdown a{
+
+.dropdown a {
     color: var(--text);
     padding: 20px 16px;
     text-decoration: none;
@@ -144,17 +153,18 @@ button:focus-visible {
 
 
 }
-.drop:hover .dropdown{
-    display: block;  
+
+.drop:hover .dropdown {
+    display: block;
     border-radius: 5px;
-   
+
 }
 
 /*
         BUTTONS
 */
 
-button{
+button {
     padding: 12px 18px;
     background-color: #2D6A4F;
     color: white;
@@ -163,13 +173,13 @@ button{
     cursor: pointer;
     font-size: 1rem;
     text-align: center;
-    
+
 }
 
 
 #accessibilityPanel {
     position: absolute;
-    right:0;
+    right: 0;
     top: 100%;
     width: 220px;
     max-width: 90vw;
@@ -178,7 +188,7 @@ button{
     color: black;
     border: 1px solid #ccc;
     border-radius: 8px;
-    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
     z-index: 1000;
 }
 
@@ -195,8 +205,8 @@ button{
 }
 
 
-.settings-container {   
-    
+.settings-container {
+
     position: relative;
     margin: 0;
 }
@@ -208,19 +218,19 @@ main {
     max-width: 1200px;
     margin: auto;
     padding: 25px;
-    box-sizing: border-box; 
+    box-sizing: border-box;
 }
 
-main h2{
+main h2 {
     text-align: center;
 }
 
-#main-content{
+#main-content {
     overflow-x: hidden;
 }
 
 
-.main{
+.main {
     display: inline-block;
     margin: auto;
     width: 92%;
@@ -228,11 +238,12 @@ main h2{
     border-style: solid;
     border-width: 1px;
     border-color: #7f869a;
-    border-radius: 5px; 
-   
-   
+    border-radius: 5px;
+
+
 }
-section{
+
+section {
     margin: 30px auto;
     text-align: center;
     box-sizing: border-box;
@@ -257,14 +268,15 @@ main section {
     padding: 40px 20px;
 
     background: linear-gradient(
-        to top, #2D6A4F, #95D5B2
+            to top, #2D6A4F, #95D5B2
     );
 
     display: block;
     border-radius: 16px;
 }
+
 .scroll-container h1,
-.scroll-container h2{
+.scroll-container h2 {
     text-align: center;
     color: #193E2E;
 
@@ -280,7 +292,7 @@ main section {
     scroll-snap-type: x mandatory;
 }
 
-.scroll-container li{
+.scroll-container li {
     flex: 0 0 260px;
     min-height: 200px;
     object-fit: cover;
@@ -289,7 +301,7 @@ main section {
     color: var(--text);
     border: 1px solid #dddddd;
     border-radius: 15px;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
     padding: 20px;
     scroll-snap-align: start;
     transition: transform 0.3s ease;
@@ -298,8 +310,9 @@ main section {
 
 .scroll-container li:hover {
     transform: translateY(-5px);
-    
+
 }
+
 .scroll-container li img {
     width: 100%;
     height: 160px;
@@ -319,7 +332,7 @@ main section {
     text-align: center;
 }
 
-.card{
+.card {
     background-color: var(--card);
     color: var(--text);
     padding: 25px;
@@ -328,7 +341,7 @@ main section {
     box-sizing: border-box;
 }
 
-main section .card{
+main section .card {
     width: 220px;
     min-height: 160px;
     background-color: var(--card);
@@ -338,7 +351,8 @@ main section .card{
     box-sizing: border-box;
     text-align: center;
 }
-.services{
+
+.services {
     display: block;
     justify-content: center;
     overflow: hidden;
@@ -363,8 +377,9 @@ main section .card{
     transition: transform 0.6s;
     transform-style: preserve-3d;
     border-radius: 12px;
-    background: none;          
+    background: none;
 }
+
 .face {
     position: absolute;
     width: 100%;
@@ -380,6 +395,7 @@ main section .card{
     padding: 20px;
     box-sizing: border-box;
 }
+
 .front {
     background: #95D5B2;
     color: #1A1A1A;
@@ -390,10 +406,12 @@ main section .card{
     color: white;
     transform: rotateY(180deg);
 }
+
 .back a {
     color: #F8F9FA;
     text-decoration: underline;
 }
+
 .container:hover .card {
     transform: rotateY(180deg);
 }
@@ -401,13 +419,13 @@ main section .card{
 /*
         TABLES
 */
-table{
+table {
     border-collapse: collapse;
     width: 100%;
 }
 
 
-table, th, td{
+table, th, td {
     text-align: center;
     border: 1px solid var(--text);
 }
@@ -415,10 +433,11 @@ table, th, td{
 /*
         FORMS
 */
-form{
+form {
     display: flex;
 }
-fieldset{
+
+fieldset {
     display: flex;
     flex-wrap: wrap;
     margin: auto;
@@ -427,18 +446,20 @@ fieldset{
     border-width: 3px;
     border-color: #7f869a;
     border-radius: 5px;
-        
+
 }
-legend{
+
+legend {
     padding: 5px;
     font-size: 1rem;
     word-spacing: 4px;
 }
-input, textarea{
+
+input, textarea {
     display: block;
     width: 95%;
     padding: 10px;
-    margin: 0px 5px 0px 5px;
+    margin: 0 5px 0 5px;
     box-sizing: border-box;
     background-color: var(--card);
     color: var(--text);
@@ -446,25 +467,26 @@ input, textarea{
     border-color: dodgerblue;
 }
 
-label{
-    display:block;
+label {
+    display: block;
     width: 100%;
     margin: 1%;
 }
-input[type = "submit"]{
+
+input[type = "submit"] {
     background-color: #2D6A4F;
     color: #fff;
     margin: 16px auto;
     padding: 6px 10px 6px 10px;
     font-weight: 700;
     font-size: 1rem;
-    border: 2px;
-    border-color: #2D6A4F;
+    border: 2px #2D6A4F;
     width: auto;
     min-width: 150px;
     border-radius: 10px;
     cursor: pointer;
 }
+
 /*
         SKIP LINK
 */
@@ -481,60 +503,68 @@ input[type = "submit"]{
     padding: 10px;
     z-index: 1000;
 }
+
 /*
         FOOTER
 */
-footer{
+footer {
     background-color: #193E2E;
     font-size: 0.9em;
     text-align: center;
-    color:#F8F9FA;
+    color: #F8F9FA;
     padding: 16px;
     margin-top: 32px;
 }
 
 
-
-.footerContent li{
+.footerContent li {
     list-style: none;
     display: inline;
 }
-footer a{
+
+footer a {
     color: #F8F9FA;
 }
+
 /*
 MOBILE RESPONSIVENESS
 */
-@media only screen and (max-width:786px){
-    header{
+@media only screen and (max-width: 786px) {
+    header {
         position: relative;
         flex-wrap: wrap;
         min-height: 0;
         padding: 15px;
     }
-header h1{
-    flex: 1 1 100%;
-    font-size: 1.25rem;
-}
+
+    header h1 {
+        flex: 1 1 100%;
+        font-size: 1.25rem;
+    }
+
     section:not(.scroll-container) {
         display: flex;
         flex-direction: column;
         gap: 18px;
     }
+
     section:not(.scroll-container) > h2 {
         display: none;
     }
+
     .scroll-container {
         display: none;
     }
+
     /* Hamburger and settings side by side */
-    .settings-container{
+    .settings-container {
         order: 2;
         position: relative;
         right: auto;
         margin: 0 10px 0 auto;
     }
-    #icon{
+
+    #icon {
         order: 3;
         float: none;
         display: block;
@@ -547,7 +577,7 @@ header h1{
         text-decoration: none;
     }
 
-    nav{
+    nav {
         order: 4;
         position: absolute;
         top: 100%;
@@ -557,7 +587,7 @@ header h1{
         z-index: 100;
     }
 
-    nav > ul{
+    nav > ul {
         display: none;
         flex-direction: column;
         gap: 0;
@@ -566,11 +596,11 @@ header h1{
         border-radius: 0 0 8px 8px;
     }
 
-    nav > ul.shownav{
+    nav > ul.shownav {
         display: flex;
     }
 
-    nav ul li{
+    nav ul li {
         display: block;
         width: 100%;
         box-sizing: border-box;
@@ -579,24 +609,24 @@ header h1{
         font-size: 1rem;
     }
 
-    nav ul li a{
+    nav ul li a {
         color: #193E2E;
         display: block;
     }
 
-    .drop{
+    .drop {
         display: block;
     }
 
     /* Goals dropdown shown inside the hamburger menu */
-    .dropdown{
+    .dropdown {
         display: block;
         position: static;
         min-width: 0;
         padding: 0 0 0 15px;
     }
 
-    .dropdown a{
+    .dropdown a {
         display: block;
         background-color: transparent;
         border: none;
@@ -604,20 +634,20 @@ header h1{
         color: #193E2E;
     }
 
-    .scroll-container ul{
+    .scroll-container ul {
         gap: 20px;
         padding: 15px 5px;
     }
 
-    .scroll-container li{
+    .scroll-container li {
         border-radius: 12px;
     }
 
-    main section .card{
+    main section .card {
         margin: 0 auto 20px;
     }
 
-    .services{
+    .services {
         display: block;
         width: 100%;
         background-color: var(--card);
@@ -628,6 +658,7 @@ header h1{
         font-size: 0.875rem;
         overflow: visible;
     }
+
     .services figure {
         display: grid;
         grid-template-columns: 40% 60%;
@@ -636,7 +667,7 @@ header h1{
     }
 
     /* Flip cards rely on hover; show both faces stacked on touch screens */
-    .container{
+    .container {
         width: 100%;
         max-width: 280px;
         height: auto;
@@ -644,24 +675,24 @@ header h1{
         margin: 0 auto;
     }
 
-    .container .card{
+    .container .card {
         height: auto;
         transform: none;
         transform-style: flat;
     }
 
-    .container:hover .card{
+    .container:hover .card {
         transform: none;
     }
 
-    .face{
+    .face {
         position: static;
         height: auto;
         backface-visibility: visible;
         margin-bottom: 10px;
     }
 
-    .back{
+    .back {
         transform: none;
     }
 }
