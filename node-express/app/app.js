@@ -23,8 +23,8 @@ app.use(express.static('public'));
 /*
         HOMEPAGE ROUTE
 */
-app.get('/', (req, res) => {
-    res.sendFile('Index.html', (err)=>{
+app.get('/', (req, res, next) => {
+    res.sendFile('Index.html', { root: __dirname + "/public" }, (err)=>{
         
     // Pass any file errors to the error handler
     if (err) {
