@@ -64,7 +64,7 @@ header{
     justify-content: space-between;
     align-items: center;
     background-color: #95D5B2;
-    color: #1B4332;  
+    color: #193E2E;  
     padding: 15px 30px;
     
 }
@@ -84,7 +84,7 @@ nav ul li{
 
 }
 nav ul li a{
-    color: #1B4332;
+    color: #193E2E;
     text-decoration: none;
     padding: 10px 16px;
     border-radius: 6px;
@@ -97,7 +97,7 @@ nav ul li a:hover {
 }
 
 nav ul li a:visited {
-    color: #1B4332;
+    color: #193E2E;
 }
 
 nav a:focus-visible,
@@ -124,7 +124,7 @@ button:focus-visible {
 }
 .drop a:hover{
     background-color: #95D5B2;
-    color: #1B4332;
+    color: #193E2E;
 }
 .dropdown {
     display: none;
@@ -266,7 +266,7 @@ main section {
 .scroll-container h1,
 .scroll-container h2{
     text-align: center;
-    color: #1B4332;
+    color: #193E2E;
 
 }
 
@@ -385,7 +385,7 @@ main section .card{
 }
 
 .back {
-    background: #1B4332;
+    background: #193E2E;
     color: white;
     transform: rotateY(180deg);
 }
@@ -484,7 +484,7 @@ input[type = "submit"]{
         FOOTER
 */
 footer{
-    background-color: #1B4332;
+    background-color: #193E2E;
     font-size: 0.9em;
     text-align: center;
     color:#F8F9FA;
@@ -571,7 +571,7 @@ header h1{
     }
 
     nav ul li a{
-        color: #1B4332;
+        color: #193E2E;
         display: block;
     }
 
@@ -592,7 +592,7 @@ header h1{
         background-color: transparent;
         border: none;
         padding: 10px 16px;
-        color: #1B4332;
+        color: #193E2E;
     }
 
     .scroll-container ul{
