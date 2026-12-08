@@ -6,17 +6,22 @@ try {
     let myName = document.querySelector('#name');
     let myEmail = document.querySelector('#email');
     let message = document.querySelector('#message');
-
+    let mylastName = document.querySelector('#lastName');
+    let yes = document.querySelector('#yes');
+    let no = document.querySelector('#no');
     if (myForm) {
-        // Handle for submission
+        // Handle form submission
         myForm.addEventListener('submit', (e) => {
 
             e.preventDefault();
 
             const formBody = {
                 name: myName.value,
+                lastName: mylastName.value,
                 email: myEmail.value,
-                message: message.value
+                message: message.value,
+                yes: yes.value,
+                no: no.value
             };
 
 
@@ -99,7 +104,7 @@ reset.addEventListener("click", () => {
     resetSettings();
 });
 
-
+//action is determined by which button is pressed
 function changeTextSize(action) {
 
     if (action === "increase") {

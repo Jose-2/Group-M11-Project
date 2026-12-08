@@ -164,7 +164,7 @@ button:focus-visible {
         BUTTONS
 */
 
-button {
+button , #goalButton {
     padding: 12px 18px;
     background-color: #2D6A4F;
     color: white;
@@ -337,12 +337,12 @@ main section {
     color: var(--text);
     padding: 25px;
     border-radius: 12px;
-    width: 280px;
+    width: 300px;
     box-sizing: border-box;
 }
 
 main section .card {
-    width: 220px;
+    width: 50%;
     min-height: 160px;
     background-color: var(--card);
     color: var(--text);

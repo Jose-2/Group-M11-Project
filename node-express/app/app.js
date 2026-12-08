@@ -36,12 +36,26 @@ app.get('/', (req, res, next) => {
 */
 
 app.post("/contact", (req, res) => {
-
-    const formdata = {
+    if (req.yes){
+         const formdata = {
         name: req.body.name,
+        lastName: req.body.lastName,
         email: req.body.email,
-        message: req.body.message
-    };
+        message: req.body.message,
+        yes: req.body.yes,
+        no: req.body.no,
+        };
+    }
+    else{
+        const formdata = {
+            name: req.body.name,
+            lastName: req.body.lastName,
+            email: req.body.email,
+            message: req.body.message,
+            yes: req.body.yes,
+            no: req.body.no,
+        };
+    }
     fs.writeFileSync(filepath, JSON.stringify(formdata, null, 2), 'utf8');
     res.json({ redirect: '/signup' });
 
@@ -54,7 +68,12 @@ app.post("/contact", (req, res) => {
 app.get('/signup', (req, res) => {
     console.log("hello");
     const data = JSON.parse(fs.readFileSync(filepath, 'utf8'));
-    res.render('signup', { name: data.name, email: data.email, message: data.message });
+    if (data.yes){
+         res.render('signup', { name: data.name, lastName: data.lastName,email: data.email, message: data.message ,yes: data.yes});
+    }
+    else{
+        res.render('signup', { name: data.name, lastName: data.lastName,email: data.email, message: data.message });
+    }
 
 })
 
